@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const Navbar = () => {
@@ -35,12 +36,12 @@ const Navbar = () => {
         </a>
 
         <div className="hidden md:flex items-center space-x-6 font-medium">
-          <a href="#" className="hover:opacity-80 transition">
+          <Link className="hover:opacity-80 transition" href="/explore">
             Explore
-          </a>
-          <a href="#" className="hover:opacity-80 transition">
-            For Creators
-          </a>
+          </Link>
+          <Link className="hover:opacity-80 transition" href="/creaters">
+            For Creater
+          </Link>
         </div>
       </div>
 

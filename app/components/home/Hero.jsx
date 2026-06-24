@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 const Hero = () => {
   return (
@@ -17,9 +18,11 @@ const Hero = () => {
         </p>
 
         <div className="mt-10 flex gap-4">
-          <button className="bg-[#fbee53] text-black font-bold px-8 py-4 rounded-full">
-            + Start a Campaign
-          </button>
+          <Link href="/campaign">
+            <button className="bg-[#fbee53] text-black font-bold px-8 py-4 rounded-full">
+              + Start a Campaign
+            </button>
+          </Link>
           <button className="bg-white text-black font-bold px-8 py-4 rounded-full">
             How It Works
           </button>
